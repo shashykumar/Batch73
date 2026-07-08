@@ -11,7 +11,7 @@ test.describe('smoke testing', () => {
         await obj.logout();
     });
 
-    test('TC002_Add_Employee', async ({page}) => {
+    test('TC002_Add_Employee_Smoke', async ({page}) => {
         //Test Steps;
         let addEmp = new General(page);
         await addEmp.openapplicaion();

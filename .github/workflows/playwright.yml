@@ -4,6 +4,12 @@ on:
     branches: [ main, master ]
   pull_request:
     branches: [ main, master ]
+
+  # Schedules the workflow to run at 8 AM every day. The 'H' in the cron expression
+  # is a placeholder for a random minute within the hour, which helps distribute
+  # the load on the CI/CD system.
+  schedule:
+    - cron: '0 8 * * *'
 jobs:
   test:
     timeout-minutes: 60
